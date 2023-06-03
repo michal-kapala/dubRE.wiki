@@ -17,9 +17,9 @@ undname <mangled name>
 ```
 
 ## Automated
-Only extract the actual name core (describing the action) except for [constructors, destructors and operators](#mangled-with-special-names).
+Only extract the actual name (identifier describing the action) and easy-to-demangle namespaces (no templating/nesting/exotic operators); name structuring for [constructors, destructors and operators](#mangled-with-special-names).
 
-PDB function set should be deduplicated on unique addresses as in a binary there can be mangled and unmangled symbols of the same function.
+PDB function set is deduplicated on unique names to prevent data-related biases and reduce the datasets before labelling.
 
 ### Unmangled
 ```
