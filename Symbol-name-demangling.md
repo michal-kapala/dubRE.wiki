@@ -101,3 +101,4 @@ Examples of excluded special name patterns found in PDB:
 - `??0<unnamed-type-PipelineState>@FD3D12StateCacheBase@@QEAA@XZ`
 - `dynamic initializer for 'FCompositeBuffer::Null''` (\` omitted)
 - `oo2net::OodleNetwork1UDP_MeasureTotalCompressedSize'::1'::dtor$0` (\` omitted)
+- `__scrt_is_nonwritable_in_current_image$filt$0`
