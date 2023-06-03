@@ -28,7 +28,7 @@ Examples:
 - `oo2net::vector<int>::~vector<int>`
 
 
-## Contructor/destructor structuring
+## Constructor/destructor structuring
 After joining metatokens into tokens, in a token list:
 - find **rightmost** :: or ::~  at index i
 - start checking symetrically
