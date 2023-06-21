@@ -11,7 +11,7 @@ Mixed paths have not been extracted for simplicity - measured cases are down-onl
 
 Let *path length* be a number of function-function edges in cross-reference graph which make a path from the root function to a string.
 
-For each binary, the following paths were extracted using experimental values for *path length* parameter:
+For each binary and for each subroutine, the following paths were extracted using experimental values for *path length* parameter:
 * direct string references (*path length* = 0)
 * upward reference paths (*path length* = 1)
 * downward reference paths (*path length* <= 2)
