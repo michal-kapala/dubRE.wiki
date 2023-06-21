@@ -5,3 +5,4 @@ Notes made during research and implementation of dubRE:
 - [research sample numbers](https://github.com/michal-kapala/dubRE/wiki/Research-dataset-samples)
 - [symbol name demangling](https://github.com/michal-kapala/dubRE/wiki/Symbol-name-demangling)
 - [tokenization and structuring](https://github.com/michal-kapala/dubRE/wiki/Tokenization-and-structuring)
+- [xref paths](https://github.com/michal-kapala/dubRE/wiki/Xref-paths)
