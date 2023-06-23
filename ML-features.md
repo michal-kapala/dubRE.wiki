@@ -27,3 +27,11 @@ From `paths` table:
 From `tokens` table:
 * literal
 * `is_name` label
+
+## Remarks
+The following features were considered:
+* function's return type
+* function's calling convention
+* function's signature (type, calling convention and argument list)
+
+The elements of a function signature in IDA are not accessible for every function and their number drastically decreases for stripped binaries, hence the above were dropped during feature selection.
