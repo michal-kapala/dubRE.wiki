@@ -7,7 +7,7 @@ Mixed paths have not been extracted for simplicity - measured cases are down-onl
 * 2nd path node function address
 * target string address
 
-3 middle-sized binaries have been evaluated to estimate average share of different cross-reference types within extracted datasets. Additionally, a large debug build of Unreal Engine game has been evaluated for comparison.
+3 middle-sized binaries have been evaluated to estimate average share of different cross-reference types within extracted datasets. Additionally, a large debug build of an Unreal Engine 5 game has been evaluated for comparison.
 
 Let *path length* be a number of function-function edges in cross-reference graph which make a path from the root function to a string.
 
