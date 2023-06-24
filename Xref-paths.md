@@ -18,6 +18,20 @@ For each binary and for each subroutine, the following paths were extracted usin
 
 ##  Type frequency
 
+### Bomber game
+
+[Bomber](https://github.com/JanSeliv/Bomber) UE5 game binary evaluation:
+* 723632 decompiled subroutines
+* 194635 strings
+* 15336795 unique function-string path samples
+
+| Type | Path length | Samples | Share (%)|
+|---|---|---|---|
+| upward | 1 | 5323103 | 34,71 |
+| direct | 0 | 573797 | 3,74 |
+| downward | 1 | 1609203 | 10,49 |
+| downward | 2 | 7830692 | 51,06 |
+
 ### Diamond Engine
 
 [Diamond Engine](https://github.com/MayKoder/Diamond-Engine) binary evaluation:
