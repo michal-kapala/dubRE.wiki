@@ -31,7 +31,7 @@ Use data transformation scripts to generate additional tables and label the samp
 1. Label function-string paths in `paths` (`to_name` column):
     * `0` for negatives (string does not include the function's name)
     * `1` for positives (string includes the function's name)
-2. Create `token_paths` table with [`make_tpaths.py`]()
+2. Create function-token `token_paths` table with [`make_tpaths.py`]()
 3. Fill in `names_func` column:
     * `0` for negatives (token is not the function's name)
     * `1` for positives (token is the function's name)
