@@ -15,9 +15,9 @@ Extract PDB information to JSON file with [PDB parser](https://github.com/michal
 
 ### IDB/i64
 Use extraction plugins for IDA to export:
-* [strings](https://github.com/michal-kapala/dubRE/blob/master/plugins/string_export.py) (`Shift` + `S`)
-* functions ([`Shift` + `F`](https://github.com/michal-kapala/dubRE/blob/master/plugins/func_export.py) followed by [`Shift` + `D`](https://github.com/michal-kapala/dubRE/blob/master/plugins/funcdata_export.py))
-* function-string cross reference [paths](https://github.com/michal-kapala/dubRE/blob/master/plugins/xref_export.py) (`Shift` + `X`)
+* [strings](https://github.com/michal-kapala/dubRE/blob/master/plugins/string_export.py) (`Shift`+`S`)
+* functions ([`Shift`+`F`](https://github.com/michal-kapala/dubRE/blob/master/plugins/func_export.py) followed by [`Shift`+`D`](https://github.com/michal-kapala/dubRE/blob/master/plugins/funcdata_export.py))
+* function-string cross reference [paths](https://github.com/michal-kapala/dubRE/blob/master/plugins/xref_export.py) (`Shift`+`X`)
 
 ## Data labelling
 Use data transformation scripts to generate additional tables and label the samples manually.
