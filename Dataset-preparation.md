@@ -36,6 +36,8 @@ Use data transformation scripts to generate additional tables and label the samp
     * `0` for negatives (token is not the function's name)
     * `1` for positives (token is the function's name)
 
+See [path labelling](https://github.com/michal-kapala/dubRE/wiki/Xref-paths#path-labelling) for manual labelling process steps.
+
 ## Data merging
 Use [`mergedb.py`](https://github.com/michal-kapala/dubRE/tree/master/scripts#mergedbpy) script to merge single-binary databases into the all-in-one database.
 
