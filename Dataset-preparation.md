@@ -30,7 +30,7 @@ Use data transformation scripts to generate additional tables and label the samp
 #### Xref paths
 1. Delete duplicates made due to recursive calls:
 ```sql
-DELETE FROM paths WHERE func_addr = path_func1
+DELETE FROM paths WHERE func_addr = path_func1 OR (path_func1 = path_func2 AND path_func1 != -1)
 ```
 2. Label function-string paths in `paths` with [`autolabel_paths.py`]().
 3. Create function-token `token_paths` table with [`make_tpaths.py`]()
