@@ -23,11 +23,11 @@ For each binary and for each subroutine, the following paths were extracted usin
 [Bomber](https://github.com/JanSeliv/Bomber) UE5 game binary evaluation:
 * 723632 decompiled subroutines
 * 194635 strings
-* 15336795 unique function-string path samples
+* 15335354 unique function-string path samples
 
 | Type | Path length | Samples | Share (%)|
 |---|---|---|---|
-| upward | 1 | 5323103 | 34,71 |
+| upward | 1 | 5321662 | 34,70 |
 | direct | 0 | 573797 | 3,74 |
 | downward | 1 | 1609203 | 10,49 |
 | downward | 2 | 7830692 | 51,06 |
@@ -93,6 +93,19 @@ The experiment showed upward references constitute a majority in average binary.
 ## Positives
 
 All positive paths (the ones referencing a string containing root function's name) were labelled. Positive-to-all path conversion rates are:
+
+### Bomber game
+
+* 15335354 path samples
+* 501 positives
+* 15334853 negatives
+
+| Type | Path length | Samples | Positives | All positives share (%)| Type sample share (%) |
+|---|---|---|---|---|---|
+| upward | 1 | 5321662 | 106 | 21,16 | 1,99E-5 |
+| direct | 0 | 573797 | 353 | 70,46 | 6,15E-4 |
+| downward | 1 | 1609203 | 27 | 5,39 | 1,68E-5 |
+| downward | 2 | 7830692 | 15 | 2,99 | 1,92E-6 |
 
 ### Diamond Engine
 
