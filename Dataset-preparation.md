@@ -15,9 +15,9 @@ Extract PDB information to JSON file with [PDB parser](https://github.com/michal
 
 ### IDB/i64
 Use extraction plugins for IDA to export:
-* [strings](https://github.com/michal-kapala/dubRE/blob/master/plugins/string_export.py) (`Shift`+`S`)
-* functions ([`Shift`+`F`](https://github.com/michal-kapala/dubRE/blob/master/plugins/func_export.py) followed by [`Shift`+`D`](https://github.com/michal-kapala/dubRE/blob/master/plugins/funcdata_export.py))
-* function-string cross reference [paths](https://github.com/michal-kapala/dubRE/blob/master/plugins/xref_export.py) (`Shift`+`X`)
+* [strings](https://github.com/michal-kapala/dubRE/blob/master/plugins/string_export.py) (`Shift` + `S`)
+* functions ([`Shift` + `F`](https://github.com/michal-kapala/dubRE/blob/master/plugins/func_export.py) followed by [`Shift` + `D`](https://github.com/michal-kapala/dubRE/blob/master/plugins/funcdata_export.py))
+* function-string cross reference [paths](https://github.com/michal-kapala/dubRE/blob/master/plugins/xref_export.py) (`Shift` + `X`)
 
 ## Data labelling
 Use data transformation scripts to generate additional tables and label the samples manually.
@@ -28,11 +28,13 @@ Use data transformation scripts to generate additional tables and label the samp
     * `0` for negatives (not a function name)
     * `1` for positives (a function name)
 #### Xref paths
-1. Label function-string paths in `paths` (`to_name` column):
-    * `0` for negatives (string does not include the function's name)
-    * `1` for positives (string includes the function's name)
-2. Create function-token `token_paths` table with [`make_tpaths.py`]()
-3. Fill in `names_func` column:
+1. Delete duplicates made due to recursive calls:
+```sql
+DELETE FROM paths WHERE func_addr = path_func1
+```
+2. Label function-string paths in `paths` with [`autolabel_paths.py`]().
+3. Create function-token `token_paths` table with [`make_tpaths.py`]()
+4. Fill in `names_func` column:
     * `0` for negatives (token is not the function's name)
     * `1` for positives (token is the function's name)
 
