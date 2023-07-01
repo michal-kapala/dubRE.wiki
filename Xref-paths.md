@@ -102,10 +102,10 @@ All positive paths (the ones referencing a string containing root function's nam
 
 | Type | Path length | Samples | Positives | All positives share (%)| Type sample share (%) |
 |---|---|---|---|---|---|
-| upward | 1 | 5321662 | 106 | 21,16 | 1,99E-5 |
-| direct | 0 | 573797 | 353 | 70,46 | 6,15E-4 |
-| downward | 1 | 1609203 | 27 | 5,39 | 1,68E-5 |
-| downward | 2 | 7830692 | 15 | 2,99 | 1,92E-6 |
+| upward | 1 | 5321662 | 106 | 21,16 | 1,99E-3 |
+| direct | 0 | 573797 | 353 | 70,46 | 6,15E-2 |
+| downward | 1 | 1609203 | 27 | 5,39 | 1,68E-3 |
+| downward | 2 | 7830692 | 15 | 2,99 | 1,92E-4 |
 
 ### Diamond Engine
 
