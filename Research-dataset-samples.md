@@ -1,9 +1,6 @@
-# Samples
-The numbers of samples used for model training in dubRe's research paper.
-
 ## Function name dataset
 
-| Kind | Nb |
+| kind | nb |
 |---|---|
 | All labeled | 68 915 |
 | Labeled positives | 9570 |
@@ -11,5 +8,23 @@ The numbers of samples used for model training in dubRe's research paper.
 | Balancing PDB positives | 49 775 |
 | Total | 118 690 |
 
-## Cross-reference dataset
+## Cross-reference path dataset
 
+### Function-to-string
+
+| kind | nb |
+|---|---|
+| All labeled |  |
+| Labeled positives | 2201 |
+| Labeled negatives |  |
+| Balancing negatives | 2201 |
+| Total | 4402 |
+
+### Function-to-token
+
+| kind | nb |
+|---|---|
+| All labeled |  |
+| Labeled positives |  |
+| Labeled negatives |  |
+| Total |  |
