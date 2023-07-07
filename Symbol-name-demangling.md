@@ -1,5 +1,12 @@
 # Demangler
-Approach for sanitizing function name samples extracted from PDB.
+DubRE comes with a partial MSVC name undecorator necessary for data classification. It supports C/C++ PDBs.
+
+Additional tools will be needed to support other compilers' mangling schemes, e.g. `rustc`'s signatures (`_ZN*`, example below):
+```
+_ZN9hashbrown3raw15Bucket$LT$T$GT$6as_ref17h99f7f5cc4c79175cE
+```
+
+Below is a loose description of the approach for sanitizing function name samples extracted from PDB.
 
 Glossary:
 - `drop` means 'truncate a part of the string'
