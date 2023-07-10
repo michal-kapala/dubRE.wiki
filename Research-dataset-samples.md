@@ -25,6 +25,6 @@
 | kind | nb |
 |---|---|
 | All labeled |  |
-| Labeled positives |  |
+| Labeled positives | 2035 |
 | Labeled negatives |  |
 | Total |  |
