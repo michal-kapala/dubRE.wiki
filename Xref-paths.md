@@ -194,16 +194,20 @@ update paths set to_name = 1 where id = 10244273
 update paths set to_name = 0 where func_addr = 5509856752 AND to_name is NULL
 ```
 
-5. A function is:
-    - a positive when it has at least 1 positive path
-    - a negative if it has no positive paths
-    - unlabelled if it has any `NULL`-labelled paths
-
 ### Methodology
 
-A function name is labelled positive when:
-* the positive token name matches the exact name retrieved from PDB
-* the positive token name is a substring of the name retrieved from PDB and is functionally equivalent to the original
+A **function** is:
+* a positive when it has at least 1 positive path
+* a negative if it has no positive paths
+* unlabelled if it has any `NULL`-labelled paths
+
+A **function-string path** is labelled positive when it includes a substring with full or partial name of the original name retrieved from symbol file.
+
+A **function-token path** is labelled positive when it ends with full or partial name of the original name retrieved from symbol file.
+
+A **function name** is labelled positive when:
+* the positive token name matches the exact name retrieved from PDB (full)
+* the positive token name is a substring of the name retrieved from PDB and is functionally equivalent to the original (partial)
 
 Examples for the latter case:
 
