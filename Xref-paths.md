@@ -151,6 +151,7 @@ The results show that upward references are rare despite consistently being the 
 ## Path labelling
 
 ### Steps
+#### Positives
 
 To label `paths` (`to_name` column):
 
@@ -171,6 +172,33 @@ SELECT * FROM paths WHERE func_addr = 4528400 and string_addr = 5351792
 UPDATE paths SET to_name = 1 WHERE id = 190995
 ```
 
+#### Negatives
+
+1. Select a single function and copy its offset:
+```sql
+select * from pdb
+```
+
+2.  Select its all xref paths:
+```sql
+select * from paths where func_addr = 5509856752
+```
+
+3. Label each of the paths - positives first:
+```sql
+update paths set to_name = 1 where id = 10244273
+```
+
+4. After labelling the positives, mark the remaining paths negative:
+```sql
+update paths set to_name = 0 where func_addr = 5509856752 AND to_name is NULL
+```
+
+5. A function is:
+    - a positive when it has at least 1 positive path
+    - a negative if it has no positive paths
+    - unlabelled if it has any `NULL`-labelled paths
+
 ### Methodology
 
 A function name is labelled positive when:
@@ -187,6 +215,6 @@ Examples for the latter case:
 | `acos` | `__CIacos` |
 
 
-Functions that meet the second requirement but are outside of max reference path length are labelled as negatives.
+Functions that meet the second requirement but are outside of max reference path length should be labelled as negatives.
 
 In cases where token name included namespaces, all occurences of the function name without namespace prefixes were checked.
