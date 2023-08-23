@@ -153,8 +153,6 @@ The results show that upward references are rare despite consistently being the 
 ### Steps
 #### Positives
 
-To label `paths` (`to_name` column):
-
 1. Select positive tokens:
 ```sql
 SELECT * FROM tokens WHERE is_name = 1
@@ -173,25 +171,24 @@ UPDATE paths SET to_name = 1 WHERE id = 190995
 ```
 
 #### Negatives
-
-1. Select a single function and copy its offset:
+1. Select unlabelled paths:
 ```sql
-select * from pdb
+SELECT * FROM paths WHERE to_name IS NULL
 ```
-
-2.  Select its all xref paths:
+2. Look up the referenced string in the IDB file and the function's name.
 ```sql
-select * from paths where func_addr = 5509856752
+-- provide the function's offset
+SELECT * FROM pdb WHERE func_addr = 12345678
 ```
-
-3. Label each of the paths - positives first:
+3. If you are sure the string does not contain any function names, mark all paths to it negatives:
 ```sql
-update paths set to_name = 1 where id = 10244273
+-- provide the string's offset
+UPDATE paths SET to_name = 0 WHERE string_addr = 5376670492
 ```
-
-4. After labelling the positives, mark the remaining paths negative:
+If you are unsure about other references, only mark the reviewed path:
 ```sql
-update paths set to_name = 0 where func_addr = 5509856752 AND to_name is NULL
+-- provide path id
+UPDATE paths SET to_name = 0 WHERE id = 1234
 ```
 
 ### Methodology
