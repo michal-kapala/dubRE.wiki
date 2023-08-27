@@ -8,6 +8,8 @@
 | Balancing PDB positives | 49 757 |
 | Total | 118 692 |
 
+`Total` refers to entire dataset size before splitting into training and testing sets (4:1 ratio).
+
 ## Cross-reference path dataset
 
 ### Function-to-string
@@ -27,3 +29,5 @@
 | Labeled positives | 2077 |
 | Labeled negatives | 921 650 |
 | Total (balanced) | 4154 |
+
+`Total (balanced)` refers to entire size of the balanced dataset version before splitting into training and testing sets (4:1 ratio).
