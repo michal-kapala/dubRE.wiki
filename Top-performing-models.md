@@ -1,0 +1,31 @@
+Evaluation results of the best [scikit-learn](https://scikit-learn.org/stable/) classifiers - see research release for full results. The below classifiers were tested in plugin-simulating pipeline (function name classifier selects input for cross-reference paths classifier). No hyperparameter tuning was applied.
+
+# Function names 
+
+Top 3 best performing function name classifiers (`accuracy + precision + recall`):
+* binary classification
+* balanced training and testing datasets
+* +90,000 total samples
+* 1 word2vec text feature
+* training/test split ratio 4:1
+
+| # | Classifier | Accuracy | Precision | Recall | Sum |
+| --- | --- | --- | --- | --- | --- |
+| 1 | [Gaussian Naive Bayes](https://scikit-learn.org/stable/modules/generated/sklearn.naive_bayes.GaussianNB.html) | 0.61856 | 0.58144 | 0.85549 | 2.05549 |
+| 2 | [AdaBoost](https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.AdaBoostClassifier.html) | 0.61873 | 0.58926 | 0.79217 | 2.00016 |
+| 3 | [Multi-Layer Perceptron](https://scikit-learn.org/stable/modules/generated/sklearn.neural_network.MLPClassifier.html) | 0.61835 | 0.59018 | 0.78285 | 1,99138 |
+
+# Cross-reference paths
+
+Top 3 best performing cross-reference path classifiers (`recall` was a priority due to extreme dataset imbalance):
+* binary classification
+* highly negative-biased training and testing datasets
+* +825,000 total samples, +2000 positives
+* 7 features, including 1 word2vec text feature
+* training/test split ratio 4:1
+
+| # | Classifier | Recall |
+|---|---|---|
+| 1 | [Decision Tree](https://scikit-learn.org/stable/modules/generated/sklearn.tree.DecisionTreeClassifier.html) | 0.63 |
+| 2 | [Random Forest](https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.RandomForestClassifier.html) | 0.58 |
+| 3 | [5-Nearest Neighbors](https://scikit-learn.org/stable/modules/generated/sklearn.neighbors.KNeighborsClassifier.html) | 0.105 |
