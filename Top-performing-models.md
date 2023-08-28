@@ -1,4 +1,8 @@
-Evaluation results of the best [scikit-learn](https://scikit-learn.org/stable/) classifiers - see research release for full results. The below classifiers were tested in plugin-simulating pipeline (function name classifier selects input for cross-reference paths classifier). No hyperparameter tuning was applied.
+Evaluation results of the best [scikit-learn](https://scikit-learn.org/stable/) classifiers - see research release for full results.
+
+The below classifiers were tested in plugin-simulating pipeline (function name classifier selects input for cross-reference paths classifier).
+
+No hyperparameter tuning was applied.
 
 # Function names 
 
