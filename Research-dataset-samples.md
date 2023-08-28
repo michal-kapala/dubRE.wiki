@@ -25,9 +25,12 @@
 
 | kind | nb |
 |---|---|
-| All labeled | 923 727 |
-| Labeled positives | 2077 |
-| Labeled negatives | 921 650 |
-| Total (balanced) | 4154 |
+| All labeled | 828 526 |
+| Labeled positives | 2070 |
+| Labeled negatives | 826 456 |
+| Total (balanced) | 4140 |
+| Total (ubbalanced) | 828 526 |
 
 `Total (balanced)` refers to entire size of the balanced dataset version before splitting into training and testing sets (4:1 ratio).
+
+`Total (ubbalanced)` refers to the size of full dataset before splitting (9:1 splitting ratio).
