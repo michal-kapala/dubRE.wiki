@@ -6,7 +6,7 @@ Feature vector for function name binary classifiers.
 
 ### Tokens
 From `tokens` table:
-* token literal
+* token literal encoded with custom-trained fastText word2vec embedder
 
 ## Reference classifier
 Feature vector for function-token reference binary classifiers.
