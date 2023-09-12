@@ -1,4 +1,4 @@
-Evaluation results of the best [scikit-learn](https://scikit-learn.org/stable/) classifiers - see research release for full results.
+Evaluation results of the best [scikit-learn](https://scikit-learn.org/stable/) classifiers - see the [research release](https://github.com/michal-kapala/dubRE/releases/tag/dubRE-research) for full results.
 
 The below classifiers were tested in plugin-simulating pipeline (function name classifier selects input for cross-reference paths classifier).
 
