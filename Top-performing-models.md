@@ -21,7 +21,7 @@ Top 3 best performing function name classifiers:
 
 # Cross-reference paths
 
-Top 3 best performing cross-reference path classifiers (accuracy was excluded due to extreme dataset imbalance):
+Top 3 best performing cross-reference path classifiers (accuracy was excluded due to extreme class imbalance in the dataset):
 * binary classification
 * highly negative-biased training and testing datasets
 * +825,000 total samples, +2000 positives
