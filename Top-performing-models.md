@@ -9,8 +9,8 @@ No hyperparameter tuning was applied.
 Top 3 best performing function name classifiers:
 * binary classification
 * balanced training and testing datasets
-* +90,000 total samples
-* 1 word2vec text feature
+* +118,000 total samples
+* 1 fastText-vectorized text feature
 * training/test split ratio 4:1
 
 | # | Classifier | Accuracy | Precision | Recall | F1 |
@@ -25,7 +25,7 @@ Top 3 best performing cross-reference path classifiers (`F1` score was a priorit
 * binary classification
 * highly negative-biased training and testing datasets
 * +825,000 total samples, +2000 positives
-* 7 features, including 1 word2vec text feature
+* 7 features, including 1 fastText-vectorized text feature
 * training/test split ratio 4:1
 
 | # | Classifier | F1 |
