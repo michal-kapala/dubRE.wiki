@@ -21,15 +21,15 @@ Top 3 best performing function name classifiers (`accuracy + precision + recall`
 
 # Cross-reference paths
 
-Top 3 best performing cross-reference path classifiers (`recall` was a priority due to extreme dataset imbalance):
+Top 3 best performing cross-reference path classifiers (`F1` score was a priority due to extreme dataset imbalance):
 * binary classification
 * highly negative-biased training and testing datasets
 * +825,000 total samples, +2000 positives
 * 7 features, including 1 word2vec text feature
 * training/test split ratio 4:1
 
-| # | Classifier | Recall |
+| # | Classifier | F1 |
 |---|---|---|
-| 1 | [Decision Tree](https://scikit-learn.org/stable/modules/generated/sklearn.tree.DecisionTreeClassifier.html) | 0.63 |
-| 2 | [Random Forest](https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.RandomForestClassifier.html) | 0.58 |
-| 3 | [5-Nearest Neighbors](https://scikit-learn.org/stable/modules/generated/sklearn.neighbors.KNeighborsClassifier.html) | 0.105 |
+| 1 | [Random Forest](https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.RandomForestClassifier.html) | 0.705 |
+| 2 | [Decision Tree](https://scikit-learn.org/stable/modules/generated/sklearn.tree.DecisionTreeClassifier.html) | 0.638 |
+| 3 | [1-Nearest Neighbors](https://scikit-learn.org/stable/modules/generated/sklearn.neighbors.KNeighborsClassifier.html) | 0.620 |
