@@ -28,8 +28,8 @@ Top 3 best performing cross-reference path classifiers (`F1` score was a priorit
 * 7 features, including 1 fastText-vectorized text feature
 * training/test split ratio 4:1
 
-| # | Classifier | F1 |
+| # | Classifier | Precision | Recall | F1 |
 |---|---|---|
-| 1 | [Random Forest](https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.RandomForestClassifier.html) | 0.705 |
-| 2 | [Decision Tree](https://scikit-learn.org/stable/modules/generated/sklearn.tree.DecisionTreeClassifier.html) | 0.638 |
-| 3 | [1-Nearest Neighbors](https://scikit-learn.org/stable/modules/generated/sklearn.neighbors.KNeighborsClassifier.html) | 0.620 |
+| 1 | [Random Forest](https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.RandomForestClassifier.html) | 0.899 | 0.580 | 0.705 |
+| 2 | [Decision Tree](https://scikit-learn.org/stable/modules/generated/sklearn.tree.DecisionTreeClassifier.html) | 0.646 | 0.630 | 0.638 |
+| 3 | [1-Nearest Neighbors](https://scikit-learn.org/stable/modules/generated/sklearn.neighbors.KNeighborsClassifier.html) | 0.649 | 0.593 | 0.620 |
