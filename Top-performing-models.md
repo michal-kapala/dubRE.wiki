@@ -6,18 +6,18 @@ No hyperparameter tuning was applied.
 
 # Function names 
 
-Top 3 best performing function name classifiers (`accuracy + precision + recall`):
+Top 3 best performing function name classifiers:
 * binary classification
 * balanced training and testing datasets
 * +90,000 total samples
 * 1 word2vec text feature
 * training/test split ratio 4:1
 
-| # | Classifier | Accuracy | Precision | Recall | Sum |
+| # | Classifier | Accuracy | Precision | Recall | F1 |
 | --- | --- | --- | --- | --- | --- |
-| 1 | [Gaussian Naive Bayes](https://scikit-learn.org/stable/modules/generated/sklearn.naive_bayes.GaussianNB.html) | 0.61856 | 0.58144 | 0.85549 | 2.05549 |
-| 2 | [AdaBoost](https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.AdaBoostClassifier.html) | 0.61873 | 0.58926 | 0.79217 | 2.00016 |
-| 3 | [Multi-Layer Perceptron](https://scikit-learn.org/stable/modules/generated/sklearn.neural_network.MLPClassifier.html) | 0.61835 | 0.59018 | 0.78285 | 1,99138 |
+| 1 | [Gaussian Naive Bayes](https://scikit-learn.org/stable/modules/generated/sklearn.naive_bayes.GaussianNB.html) | 0.61856 | 0.58144 | 0.85549 | 0.692 |
+| 2 | [AdaBoost](https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.AdaBoostClassifier.html) | 0.61873 | 0.58926 | 0.79217 | 0.676 |
+| 3 | [Multi-Layer Perceptron](https://scikit-learn.org/stable/modules/generated/sklearn.neural_network.MLPClassifier.html) | 0.61835 | 0.59018 | 0.78285 | 0.673 |
 
 # Cross-reference paths
 
